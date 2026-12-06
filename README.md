@@ -65,11 +65,11 @@ Suggested settings are a starting point, not a light meter reading. Check your c
 <table>
   <tr>
     <td align="center" width="25%">
-      <img src="assets/cla-shot-home.jpg" alt="Cameras Lights Action Home screen with today's shoot: Leica SL3 with Summilux SL 50 at f/1.4, 1/125 and ISO 1600" width="200"><br>
+      <img src="assets/cla-shot-home.jpg" alt="Cameras Lights Action Home screen with a sample photo and today's shoot: Leica SL3 with Summilux SL 50 at f/1.4, 1/8000 and ISO 100 in bright sun" width="200"><br>
       <strong>Today's shoot</strong>
     </td>
     <td align="center" width="25%">
-      <img src="assets/cla-shot-shoot.jpg" alt="Shoot screen with the type of photo step: portrait, landscape, street, sports and action, night, product, event and macro" width="200"><br>
+      <img src="assets/cla-shot-shoot.jpg" alt="Shoot settings screen with flash off camera and your settings: ISO 200, f/2.8 and 1/200 for a sample Leica SL3 with Summilux SL 50" width="200"><br>
       <strong>Shoot, step by step</strong>
     </td>
     <td align="center" width="25%">
@@ -77,7 +77,7 @@ Suggested settings are a starting point, not a light meter reading. Check your c
       <strong>Your gear</strong>
     </td>
     <td align="center" width="25%">
-      <img src="assets/cla-shot-lesson-step.jpg" alt="Lesson 1, f/1.4 vs f/8, step 5 of 7: When f/8 is the right call, with example settings for a landscape in bright sun and a group in open shade" width="200"><br>
+      <img src="assets/cla-shot-lesson-step.jpg" alt="Lesson 1, f/1.4 vs f/8, step 1 of 7: What aperture is, with a big f/1.4 opening next to a small f/8 opening" width="200"><br>
       <strong>Learn, Lesson 1</strong>
     </td>
   </tr>
